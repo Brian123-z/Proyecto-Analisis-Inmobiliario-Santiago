@@ -1,0 +1,23 @@
+# --- Archivos de Sistema ---
+.DS_Store
+Thumbs.db
+
+# --- Python & Jupyter ---
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+venv/
+env/
+
+# --- Power BI ---
+# Ignora copias de seguridad temporales
+*.bak
+*.log
+
+# --- Datos ---
+# Si quieres que otros vean el CSV original déjalo fuera, 
+# pero si es muy pesado puedes ignorarlo:
+# DATA/inmobiliario_dirty.csv
+
+# --- VS Code ---
+.vscode/
